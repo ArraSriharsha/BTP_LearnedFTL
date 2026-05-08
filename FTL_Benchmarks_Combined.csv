@@ -1,0 +1,5 @@
+FTL,FIO - Seq Read – Latency (ms),FIO - Seq Read – IOPS,FIO - Seq Read – Bandwidth (MB/s),FIO - Seq Write – Latency (ms),FIO - Seq Write – IOPS,FIO - Seq Write – Bandwidth (MB/s),FIO - Rand Read – Latency (ms),FIO - Rand Read – IOPS,FIO - Rand Read – Bandwidth (MB/s),FIO - Rand Write – Latency (ms),FIO - Rand Write – IOPS,FIO - Rand Write – Bandwidth (MB/s),FIO - Mixed 70/30 – Latency (ms),FIO - Mixed 70/30 – IOPS,FIO - Mixed 70/30 – Bandwidth (MB/s),RocksDB - fillrandom – Ops/sec,RocksDB - readrandom – Ops/sec,RocksDB - overwrite – Ops/sec,Microbench - GC Stress – Latency (ms),Microbench - Mapping Cache Stress – Latency (ms)
+LEAFTL,63.71,13,53,63.76,13,53,58.30,14,58,74.90,11,45,158.03,4728,18,21873,471465,21348,3154.569,1126.761
+DFTL,41.97,20,79,370.12,2623,10,55.48,15,61,288.98,3324,12,100.36,4166,16,21756,474937,21414,14420.217,1057.245
+TPFTL,47.69,17,68,288.97,3341,13,58.90,14,57,290.00,3314,12,103.85,4097,16,22604,421226,22983,15091.314,1025.406
+LD-TPFTL,36.48,23,93,293.28,3288,12,51.83,15,62,288.47,3321,12,93.42,4347,16,22073,454370,23021,14374.867,1006.020
